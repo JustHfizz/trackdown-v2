@@ -20,6 +20,6 @@
   "homepage": "https://github.com/jbalagiya/TrackDown-V2#readme",
   "devDependencies": {
     "eslint": "^8.57.1",
-    "wrangler": "^4.90.0"
+    "wrangler": "^4.171.1"
   }
 }
